@@ -1,0 +1,4 @@
+Entry verified locally (run 13:02 WIB 26 Nov 2026):
+- python3 main.py run 2x, output byte-identical
+- sha256 /output/entry.txt: 28e50fed711e658ae1137f52a459fc51c031483594e4664566df7ad6f137a33a
+- text (157 chars, 1 line, <=200): I'm away until Monday; honestly, my inbox will still be a mountain when I return, so I'll reply in the order things catch fire — politely, and slightly late.
